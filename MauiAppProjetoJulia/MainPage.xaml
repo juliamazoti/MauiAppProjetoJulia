@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppProjetoJulia.MainPage"
+             Title="Previsão do Tempo">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Color x:Key="PrimaryBlue">#1D4ED8</Color>
+            <Color x:Key="PrimaryBlueDark">#0F172A</Color>
+            <Color x:Key="AccentBlue">#38BDF8</Color>
+            <Color x:Key="PageBackground">#020617</Color>
+            <Color x:Key="CardBackground">#0B1120</Color>
+            <Color x:Key="TextPrimary">#E5E7EB</Color>
+            <Color x:Key="TextSecondary">#9CA3AF</Color>
+
+            <Style TargetType="Label">
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="TextColor" Value="{StaticResource TextPrimary}" />
+            </Style>
+
+            <Style x:Key="SectionTitleLabelStyle" TargetType="Label">
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="{StaticResource TextPrimary}" />
+            </Style>
+
+            <Style x:Key="CaptionLabelStyle" TargetType="Label">
+                <Setter Property="FontSize" Value="13" />
+                <Setter Property="TextColor" Value="{StaticResource TextSecondary}" />
+            </Style>
+
+            <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource PrimaryBlue}" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="CornerRadius" Value="22" />
+                <Setter Property="HeightRequest" Value="44" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="Padding" Value="16,0" />
+            </Style>
+
+            <Style x:Key="OutlineButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="TextColor" Value="{StaticResource AccentBlue}" />
+                <Setter Property="BorderColor" Value="{StaticResource AccentBlue}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="22" />
+                <Setter Property="HeightRequest" Value="40" />
+            </Style>
+
+            <Style x:Key="SearchBarStyle" TargetType="SearchBar">
+                <Setter Property="BackgroundColor" Value="#0B1120" />
+                <Setter Property="TextColor" Value="{StaticResource TextPrimary}" />
+                <Setter Property="PlaceholderColor" Value="{StaticResource TextSecondary}" />
+            </Style>
+
+            <Style x:Key="cabecalho_listview" TargetType="Grid">
+                <Setter Property="BackgroundColor"
+                        Value="{AppThemeBinding Light={StaticResource Gray100}, 
+                                                Dark={StaticResource Primary}}" />
+                <Setter Property="Padding" Value="6,4" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="{StaticResource PageBackground}" Offset="0" />
+            <GradientStop Color="#020617" Offset="0.4" />
+            <GradientStop Color="#0B1120" Offset="1" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="24,24,24,40"
+            Spacing="20">
+
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Previsão do Tempo"
+                       Style="{StaticResource SectionTitleLabelStyle}" />
+                <Label Text="Busque a previsão por cidade e acompanhe o histórico das consultas."
+                       Style="{StaticResource CaptionLabelStyle}" />
+            </VerticalStackLayout>
+
+            <Border BackgroundColor="{StaticResource CardBackground}"
+                    StrokeThickness="0"
+                    HorizontalOptions="Fill">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18" />
+                </Border.StrokeShape>
+                <Border.Shadow>
+                    <Shadow Brush="#000000"
+                            Offset="0,4"
+                            Radius="12"
+                            Opacity="0.4" />
+                </Border.Shadow>
+
+                <Grid ColumnDefinitions="*,Auto"
+                      Padding="14"
+                      ColumnSpacing="10"
+                      VerticalOptions="Center">
+                    <SearchBar x:Name="txt_cidade"
+                               Style="{StaticResource SearchBarStyle}"
+                               Placeholder="Digite o nome da cidade" />
+                    <Button Text="Buscar"
+                            Clicked="Button_Clicked"
+                            Style="{StaticResource PrimaryButtonStyle}"
+                            HorizontalOptions="End" />
+                </Grid>
+            </Border>
+
+            <Label x:Name="lbl_res"
+                   LineBreakMode="WordWrap"
+                   Style="{StaticResource CaptionLabelStyle}" />
+
+            <Border BackgroundColor="{StaticResource CardBackground}"
+                    StrokeThickness="0"
+                    HorizontalOptions="Fill"
+                    Margin="0,10,0,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18" />
+                </Border.StrokeShape>
+                <Border.Shadow>
+                    <Shadow Brush="#000000"
+                            Offset="0,4"
+                            Radius="12"
+                            Opacity="0.4" />
+                </Border.Shadow>
+
+                <VerticalStackLayout Spacing="12"
+                                     Padding="14">
+
+                    <Grid ColumnDefinitions="*, Auto, Auto"
+                          ColumnSpacing="8">
+                        <SearchBar x:Name="txt_search"
+                                   Style="{StaticResource SearchBarStyle}"
+                                   Placeholder="Buscar nas previsões salvas"
+                                   TextChanged="txt_search_TextChanged">
+                            <SearchBar.Margin>
+                                <OnPlatform x:TypeArguments="Thickness">
+                                    <On Platform="Android" Value="-8,0,0,0" />
+                                    <On Platform="UWP" Value="5,0,5,0" />
+                                </OnPlatform>
+                            </SearchBar.Margin>
+                        </SearchBar>
+
+                        <DatePicker Grid.Column="1"
+                                    HorizontalOptions="End"
+                                    WidthRequest="110" />
+                        <DatePicker Grid.Column="2"
+                                    HorizontalOptions="End"
+                                    WidthRequest="110" />
+                    </Grid>
+
+                    <Border Margin="0,6,0,0"
+                            Stroke="{StaticResource PrimaryBlue}"
+                            StrokeThickness="1"
+                            HorizontalOptions="Fill">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="14" />
+                        </Border.StrokeShape>
+
+                        <ListView x:Name="lst_previsoes_tempo"
+                                  BackgroundColor="Transparent"
+                                  SeparatorColor="#1F2937"
+                                  IsPullToRefreshEnabled="True"
+                                  Refreshing="lst_previsoes_tempo_Refreshing"
+                                  ItemSelected="lst_previsoes_tempo_ItemSelected"
+                                  RowHeight="44">
+
+                            <ListView.Header>
+                                <Grid ColumnDefinitions="*, *, *, *, *, *"
+                                      Style="{StaticResource cabecalho_listview}">
+                                    <Label Grid.Column="0" Text="ID" Padding="5" FontAttributes="Bold" TextColor="White" />
+                                    <Label Grid.Column="1" Text="Cidade" Padding="5" FontAttributes="Bold" TextColor="White" />
+                                    <Label Grid.Column="2" Text="Data" Padding="5" FontAttributes="Bold" TextColor="White" />
+                                    <Label Grid.Column="3" Text="Previsão" FontAttributes="Bold" TextColor="White" />
+                                    <Label Grid.Column="4" Text="Máxima" FontAttributes="Bold" TextColor="White" />
+                                    <Label Grid.Column="5" Text="Min" FontAttributes="Bold" TextColor="White" />
+                                </Grid>
+                            </ListView.Header>
+
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <ViewCell>
+                                        <ViewCell.ContextActions>
+                                            <MenuItem Text="Remover" Clicked="MenuItem_Clicked" />
+                                        </ViewCell.ContextActions>
+                                        <Grid ColumnDefinitions="*, *, *, *, *, *"
+                                              Padding="6,4">
+                                            <Label Grid.Column="0" Text="{Binding Id}" Padding="5" />
+                                            <Label Grid.Column="1" Text="{Binding Cidade}" Padding="5" />
+                                            <Label Grid.Column="2" Text="{Binding DataConsulta}" Padding="5" />
+                                            <Label Grid.Column="3" Text="{Binding description}" />
+                                            <Label Grid.Column="4" Text="{Binding temp_max}" />
+                                            <Label Grid.Column="5" Text="{Binding temp_min}" />
+                                        </Grid>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Desconectar"
+                    Clicked="Button_Logout"
+                    Style="{StaticResource OutlineButtonStyle}"
+                    HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

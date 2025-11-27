@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\models\\tempo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\models\\tempo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\views\\cadastro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\views\\cadastro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\views\\cadastro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\views\\cadastro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\shared\\loggeduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\shared\\loggeduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\models\\dadosusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\models\\dadosusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\helpers\\sqlitedatabasehelperuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\helpers\\sqlitedatabasehelperuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\services\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\services\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|c:\\users\\julia\\onedrive\\desktop\\tecnicasii\\mauiappprojetojulia\\mauiappprojetojulia\\helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6054E24B-CCC6-422E-A570-395760C96E29}|MauiAppProjetoJulia\\MauiAppProjetoJulia.csproj|solutionrelative:mauiappprojetojulia\\helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tempo.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Models\\Tempo.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Models\\Tempo.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Models\\Tempo.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Models\\Tempo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:00:13.895Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppProjetoJulia\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-07T23:10:24.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\AppShell.xaml.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:02:51.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\App.xaml.cs*",
+              "RelativeToolTip": "MauiAppProjetoJulia\\App.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:01:34.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Login.xaml",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Views\\Login.xaml",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Login.xaml",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Views\\Login.xaml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAYwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-07T23:24:46.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Views\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Login.xaml.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Views\\Login.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:25:56.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\App.xaml",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\App.xaml",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\App.xaml",
+              "RelativeToolTip": "MauiAppProjetoJulia\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-07T23:01:24.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\AppShell.xaml",
+              "RelativeToolTip": "MauiAppProjetoJulia\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-07T23:01:49.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cadastro.xaml",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Cadastro.xaml",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Views\\Cadastro.xaml",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Cadastro.xaml",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Views\\Cadastro.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-07T23:50:20.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAADwv0QAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T23:48:21.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\MainPage.xaml.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAIwIQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:03:10.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\MauiProgram.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:03:21.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\GlobalXmlns.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T23:07:16.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoggedUser.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Shared\\LoggedUser.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Shared\\LoggedUser.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Shared\\LoggedUser.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Shared\\LoggedUser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIAwwA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:44:17.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cadastro.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Cadastro.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Views\\Cadastro.xaml.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Views\\Cadastro.xaml.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Views\\Cadastro.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T00:22:15.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DadosUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Models\\DadosUsuario.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Models\\DadosUsuario.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Models\\DadosUsuario.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Models\\DadosUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:26:49.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SQLiteDatabaseHelperUser.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelperUser.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelperUser.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelperUser.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelperUser.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwDgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:26:58.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Services\\ServiceHelper.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Services\\ServiceHelper.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Services\\ServiceHelper.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Services\\ServiceHelper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA7wBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:43:30.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SQLiteDatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelper.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelper.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Helpers\\SQLiteDatabaseHelper.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T22:57:40.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Services\\Service.cs",
+              "RelativeDocumentMoniker": "MauiAppProjetoJulia\\Services\\Service.cs",
+              "ToolTip": "C:\\Users\\Julia\\OneDrive\\Desktop\\tecnicasII\\MauiAppProjetoJulia\\MauiAppProjetoJulia\\Services\\Service.cs",
+              "RelativeToolTip": "MauiAppProjetoJulia\\Services\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:01:05.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
